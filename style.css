@@ -823,7 +823,7 @@ button {
 }
 
 .memories-button {
-  display: inline-flex;
+  display: none;
   align-items: center;
   gap: 10px;
   margin-top: 60px;
